@@ -1,10 +1,10 @@
 {
-  "run_id": "20261207_013126",
-  "timestamp_utc": "2026-12-07T01:31:28.375832+00:00",
+  "run_id": "20261207_103714",
+  "timestamp_utc": "2026-12-07T10:37:15.700474+00:00",
   "forecast_data": {
-    "issue_timestamp": "2026-12-07T01:31:27.840974+00:00",
+    "issue_timestamp": "2026-12-07T10:37:15.150182+00:00",
     "horizon_hours": 24,
-    "target_timestamp": "2026-12-08T01:31:27.840983+00:00",
+    "target_timestamp": "2026-12-08T10:37:15.150191+00:00",
     "cities": {
       "Lahore": {
         "status": "success",
