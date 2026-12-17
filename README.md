@@ -65,6 +65,8 @@ An end-to-end, reproducible air-quality operational pipeline and decision-suppor
 
 ---
 
+> **Maintenance Note (Dec 2026):** The GitHub Actions hourly cron schedule in `.github/workflows/hourly_pipeline.yml` has been disabled (`workflow_dispatch` manual runs only) and automatic Vercel Git deployments are paused via `vercel.json`.
+
 ## 1. Project Overview
 
 ### Problem Statement
